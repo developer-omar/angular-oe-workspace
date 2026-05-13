@@ -11,6 +11,11 @@
     "skipLibCheck": true,
     "isolatedModules": true,
     "experimentalDecorators": true,
+    "paths": {
+      "oe-side-menu": [
+        "./dist/oe-side-menu"
+      ]
+    },
     "importHelpers": true,
     "target": "ES2022",
     "module": "preserve"
@@ -21,5 +26,19 @@
     "strictInputAccessModifiers": true,
     "strictTemplates": true
   },
-  "files": []
+  "files": [],
+  "references": [
+    {
+      "path": "./projects/oe-side-menu/tsconfig.lib.json"
+    },
+    {
+      "path": "./projects/oe-side-menu/tsconfig.spec.json"
+    },
+    {
+      "path": "./projects/oe-testbed-app/tsconfig.app.json"
+    },
+    {
+      "path": "./projects/oe-testbed-app/tsconfig.spec.json"
+    }
+  ]
 }
